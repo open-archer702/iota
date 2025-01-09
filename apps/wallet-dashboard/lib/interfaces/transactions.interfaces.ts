@@ -16,6 +16,8 @@ export enum TransactionAction {
     Transaction = 'Transaction',
     Staked = 'Staked',
     Unstaked = 'Unstaked',
+    TimelockedStaked = 'Timelocked Staked',
+    TimelockedUnstaked = 'Timelocked Unstaked',
     Rewards = 'Rewards',
     PersonalMessage = 'PersonalMessage',
 }
