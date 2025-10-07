@@ -139,6 +139,6 @@ jobs:
 
       - name: Attach artifact to ${{ needs.determine-ref-and-networks.outputs.iota_ref }} release in GH
         if: github.event_name == 'release'
-        uses: softprops/action-gh-release@c062e08bd532815e2082a85e87e3ef29c3e6d191 # v2.0.8
+        uses: softprops/action-gh-release@aec2ec56f94eb8180ceec724245f64ef008b89f5 # v2.4.0
         with:
           files: ${{ steps.vars.outputs.target_dir }}/${{ steps.vars.outputs.archive_name }}
